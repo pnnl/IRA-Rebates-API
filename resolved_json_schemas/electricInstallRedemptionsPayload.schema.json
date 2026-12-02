@@ -219,7 +219,7 @@
           "properties": {
             "energy_guide_estimated_energy_use_kwh": {
               "type": "integer",
-              "exclsuiveMinimum": 0
+              "exclusiveMinimum": 0
             }
           },
           "required": [
@@ -413,7 +413,7 @@
                   "cfm25": {
                     "description": "Total duct leakage cfm at 25 Pa pressure difference",
                     "type": "number",
-                    "exclusiveminimum": 0
+                    "exclusiveMinimum": 0
                   },
                   "is_leakage_rate_known": {
                     "type": "boolean"
@@ -838,50 +838,6 @@
           "required": [
             "upgrade_component_details"
           ]
-        }
-      }
-    },
-    {
-      "if": {
-        "properties": {
-          "is_final_project_redemption": {
-            "const": true
-          }
-        },
-        "required": [
-          "is_final_project_redemption"
-        ]
-      },
-      "then": {
-        "required": [
-          "project_completion_date"
-        ]
-      },
-      "else": {
-        "not": {
-          "required": [
-            "project_completion_date"
-          ]
-        }
-      }
-    },
-    {
-      "$comment": "A zero dollar installation_cost is only allowed if is_final_project_redemption is true.",
-      "if": {
-        "properties": {
-          "is_final_project_redemption": {
-            "const": true
-          }
-        },
-        "required": [
-          "is_final_project_redemption"
-        ]
-      },
-      "else": {
-        "properties": {
-          "installation_cost": {
-            "exclusiveMinimum": 0
-          }
         }
       }
     }
