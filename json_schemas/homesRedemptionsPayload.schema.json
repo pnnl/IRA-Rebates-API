@@ -30,7 +30,8 @@
       "$ref": "/schemas/definitions#project_completion_date"
     },
     "rebate_deducted": {
-      "$ref": "/schemas/definitions#rebate_deducted"
+      "$ref": "/schemas/definitions#rebate_deducted",
+      "description": "This is the amount of money rebated to the claimant by the state. If the claimant is the homeowner or building owner, this will be the same as total_rebate_payout. If the claimant is an aggregator, this may or may not be the same as total_rebate_payout."
     },
     "rebate_type": {
       "$ref": "/schemas/definitions#rebate_type"
@@ -39,7 +40,8 @@
       "$ref": "/schemas/definitions#homes_safety_checks"
     },
     "total_rebate_payout": {
-      "$ref": "/schemas/definitions#total_rebate_payout"
+      "$ref": "/schemas/definitions#total_rebate_payout",
+      "description": "This is the amount of money that the homeowner or building owner received for the rebate. This should not include any contractor incentive amounts."
     },
     "vendor_id": {
       "$ref": "/schemas/definitions#vendor_id"

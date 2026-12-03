@@ -481,11 +481,11 @@
         "description": "This is a calendar date in the form YYYY-MM-DD. Time zone is immaterial."
       },
       "rebate_deducted": {
+        "description": "This is the amount of money rebated to the claimant by the state. If the claimant is the homeowner or building owner, this will be the same as total_rebate_payout. If the claimant is an aggregator, this may or may not be the same as total_rebate_payout.",
         "type": "number",
         "minimum": 0,
         "multipleOf": 0.01,
-        "title": "Rebate deducted",
-        "description": "This is the amount that was deducted from the customer's/homeowner's purchase price or invoiced amount for products and/or installation."
+        "title": "Rebate deducted"
       },
       "rebate_type": {
         "title": "Rebate type",
@@ -618,10 +618,10 @@
         "description": "The state attests that they have obtained the required proof of identify, proof of ownership, and proof of income for this rebate."
       },
       "total_rebate_payout": {
+        "description": "This is the amount of money that the homeowner or building owner received for the rebate. This should not include any contractor incentive amounts.",
         "type": "number",
         "multipleOf": 0.01,
         "minimum": 0,
-        "description": "The amount rebated to the claimant by the state. Unless the claimant is an aggregator and the aggregator is retaining a portion of the rebate, this should be the same as rebate_deducted. Do NOT include any contractor incentive amounts.",
         "title": "Total rebate payout"
       },
       "unit_name_or_number": {
