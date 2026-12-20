@@ -840,50 +840,6 @@
           ]
         }
       }
-    },
-    {
-      "if": {
-        "properties": {
-          "is_final_project_redemption": {
-            "const": true
-          }
-        },
-        "required": [
-          "is_final_project_redemption"
-        ]
-      },
-      "then": {
-        "required": [
-          "project_completion_date"
-        ]
-      },
-      "else": {
-        "not": {
-          "required": [
-            "project_completion_date"
-          ]
-        }
-      }
-    },
-    {
-      "$comment": "A zero dollar installation_cost is only allowed if is_final_project_redemption is true.",
-      "if": {
-        "properties": {
-          "is_final_project_redemption": {
-            "const": true
-          }
-        },
-        "required": [
-          "is_final_project_redemption"
-        ]
-      },
-      "else": {
-        "properties": {
-          "installation_cost": {
-            "exclusiveMinimum": 0
-          }
-        }
-      }
     }
   ]
 }
